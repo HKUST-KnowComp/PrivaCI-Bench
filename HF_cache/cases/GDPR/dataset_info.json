@@ -11,49 +11,49 @@
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "sender_role": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "recipient": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "recipient_role": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "subject": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "subject_role": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "information_type": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "consent_form": {
       "dtype": "string",
@@ -68,14 +68,14 @@
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "violated_articles": {
       "feature": {
         "dtype": "string",
         "_type": "Value"
       },
-      "_type": "Sequence"
+      "_type": "List"
     },
     "case_content": {
       "dtype": "string",

@@ -1,4 +1,9 @@
 # Official Code Repo for PrivaCI-Bench
+## News
+
+- **v1.1** revises 1,946 case records. The update resolves inconsistencies between case text and labels, clarifies missing decision conditions, and corrects legal references. All 6,420 cases retain their original row positions. See the [case repair notes](CASE_REPAIR.md).
+- **v1.0** is the original 6,420-case release spanning AI_ACT, GDPR, HIPAA, and ACLU.
+
 
 ## Our Re-annotation of the EU AI Act Compliance Checker
 
